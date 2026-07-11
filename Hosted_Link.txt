@@ -1,0 +1,9 @@
+Hosted Application URL:
+[Paste your live Vercel/Netlify URL here after deploying]
+
+How to deploy (Vercel, ~2 minutes):
+1. Push this project to a new GitHub repository.
+2. Go to https://vercel.com/new and import that repository.
+3. Framework preset "Next.js" will be auto-detected — no config needed.
+4. Click Deploy.
+5. Copy the generated URL (e.g. https://fanfest-2026-clone.vercel.app) and paste it above.
